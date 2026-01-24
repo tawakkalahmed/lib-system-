@@ -7,7 +7,6 @@ public class classlib {
     static ArrayList<String> name = new ArrayList<>();
     static Scanner scan = new Scanner(System.in);
 
-
     public void lib() {
 
         System.out.println("book name please ");
@@ -31,25 +30,11 @@ public class classlib {
 
     }
 
-    public void member() {
+    public void show() {
 
-        System.out.println("eneter your name ");
-        String student = scan.nextLine();
-        char c = 0;
-        for (int i = 0; i < student.length(); i++) {
-            c = student.charAt(i);
-        }
+        for (String books : t) {
 
-
-        if (Character.isLetter(c)) {
-            if (Character.isLetterOrDigit(c)) {
-                name.add(student);
-                System.out.println("nice choice ");
-
-            }
-
-        } else {
-            System.out.println("no sy or number in the start  ");
+            System.out.println(books);
         }
 
 
@@ -80,7 +65,7 @@ public class classlib {
         name.toLowerCase();
         for (int i = 0; i < name.length(); i++) {
 
-            if (3 <= name.charAt(i)) {
+            if (3 < name.charAt(i)) {
                 System.out.println("full name needed ");
             }
             break;
@@ -101,8 +86,6 @@ public class classlib {
         }
 
     }
-
-
     public void rn() {
 
         name();
@@ -111,7 +94,25 @@ public class classlib {
 
 
     }
+
+
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
